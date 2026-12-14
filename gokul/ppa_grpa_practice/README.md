@@ -17,11 +17,12 @@ Run a `.py` file (`python week3_ppa.py`) to check every solution in it against a
 
 ## How to practise in the notebook
 
-1. Run the **Setup** cell.
-2. Write your answer in the cell under the question.
-   - **Program questions:** write your program inside the given function. Use `input()` and `print()` as you would on the portal.
-   - **Function questions:** complete the function body. The check cell shows the portal's hidden driver code that reads the input and calls your function.
-3. Run your answer cell, then the **Check** cell. It prints `✅ passed` if your answer is correct for every public and private test case. If not, it shows the input, the expected output and your output.
+1. Run the **Setup** cell first.
+2. Write your answer by replacing `pass` in the function under each question (returning the result directly — no `input()` or `print()` needed).
+3. Run your answer cell, then run the **Check** cell under it (`assert` tests). It prints `✅ ... passed` if every test passes, or raises an `AssertionError`.
+4. Run the **Self-check (all questions)** cell at the bottom to verify all questions in the week at once.
+
+(`weekN_ppa.py` and `weekN_grpa.py` still keep the original portal `input()` / `print()` reference solutions.)
 
 ## Questions per week
 
